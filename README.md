@@ -1,5 +1,7 @@
 # Team Habits for Coding Agents
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/team-habits)
+
 AI coding agents fail in the same ways human teams always have. A suggestion quietly becomes a decision. Notes pile up until nobody knows which line is still true. One word means two different things. Work starts on whatever looks easiest.
 
 Software teams found fixes for these long ago: decision records, current-state documents, a shared glossary, dependency-based ordering, independent review. This pack teaches your agent those habits, one skill per failure, and tells it where to write things down so the next session can pick up where this one stopped.
@@ -90,3 +92,11 @@ MIT License. See [LICENSE](https://github.com/AllegroMoltoV/team-habits-for-codi
 | 1.2 | 2026-11-02 | `start-here`: the table now describes each situation by what the request and the repository show at the start of the work. Agents load skills while they orient themselves, before the first edit, so situations that only arise mid-task were often missed. README: added who the pack is for and when each skill helps. |
 | 1.1 | 2026-10-31 | `requirements-vs-means`: requirements derived from a hedged statement stay Open. `requirements-vs-means` and `record-placement`: name people as the project glossary does, not from git config. |
 | 1.0 | 2026-10-31 | First release: `start-here` and six skills. |
+
+---
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://a11v.dev/logo-on-dark.svg"><img src="https://a11v.dev/logo-on-light.svg" alt="a11v lab" width="120"></picture>
+
+by [a11v lab](https://a11v.dev/team-habits).
+
+The a11v lab logo is not covered by this repository's license.
